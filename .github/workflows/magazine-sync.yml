@@ -25,7 +25,7 @@ concurrency:
 
 jobs:
   sync:
-    runs-on: macos-15          # 표지 글을 애플 Vision 으로 읽는다
+    runs-on: macos-15-intel    # 표지 글을 애플 Vision 으로 읽는다(애플 실리콘 실행기는 자리가 모자라 15분 동안 못 잡았다 — 2026-12-04)
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
