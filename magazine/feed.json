@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "issues": [
+    { "id": "Dges2CiGKKt", "title": "아카츠키 패딩이\n스파오에 나왔어요", "highlight": "스파오", "kicker": "스파오 × 나루토 질풍전 2탄",
+      "lat": 37.5446, "lng": 127.0557, "zoom": 4, "country": "KR", "slides": 7, "posted": "2026-12-03", "lang": "ko" },
+    { "id": "DgeYGAuGNFg", "title": "치이카와 가마쿠라 가게\n그냥 가면 못 들어가요", "highlight": "그냥 가면", "kicker": "12월 21일, 가마쿠라에 새로 열어요",
+      "lat": 35.3192, "lng": 139.5467, "zoom": 4.5, "country": "JP", "slides": 9, "posted": "2026-12-03", "lang": "ko" },
+    { "id": "DgeUuGLmELs", "title": "일본 여행이 지금\n할인 중이에요", "highlight": "할인 중", "kicker": "100엔 823원, 19년 만에 가장 싸요",
+      "lat": 36.2, "lng": 138.3, "zoom": 2.2, "country": "JP", "slides": 7, "posted": "2026-12-03", "lang": "ko" },
+    { "id": "DgcJKDZmHMK", "title": "게임으로 보는\n일본 여행 간 우리 모습 ..", "highlight": "일본 여행", "kicker": "여행 공감",
+      "lat": 35.6595, "lng": 139.7005, "zoom": 4.5, "country": "JP", "slides": 11, "posted": "2026-12-02", "lang": "ko" },
+    { "id": "Dgb80zdmFNI", "title": "여행 다녀오면 사진첩에\n꼭 남아 있는 사진", "highlight": "꼭 남아 있는 사진", "accent": "#ff8a3d", "kicker": "몇 장 있는지 세어 보세요",
+      "slides": 8, "posted": "2026-12-02", "lang": "ko" },
+    { "id": "DgZ-Ja1GHo4", "title": "연차 이틀로 9일,\n나흘이면 10일 떠나요", "highlight": "나흘이면 10일 떠나요", "accent": "#ff8a3d", "kicker": "2027년 달력에 미리 표시해 두세요",
+      "slides": 7, "posted": "2026-12-01", "lang": "ko" },
+    { "id": "DgZ36YvGPBm", "title": "2027년 해외여행 전에\n바뀐 것 5가지", "highlight": "바뀐 것 5가지", "accent": "#ff8a3d", "kicker": "출발 전에 저장",
+      "slides": 7, "posted": "2026-12-01", "lang": "ko" },
+    { "id": "DgZkAD9mIwg", "title": "새해 첫 해가\n가장 먼저 뜨는 곳", "highlight": "가장 먼저 뜨는 곳", "accent": "#ff8a3d", "kicker": "2027년 1월 1일, 미리 저장",
+      "lat": 35.3591, "lng": 129.3606, "zoom": 4, "country": "KR", "slides": 7, "posted": "2026-12-01", "lang": "ko" }
+  ]
+}

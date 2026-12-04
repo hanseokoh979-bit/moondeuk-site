@@ -1,0 +1,2083 @@
+{
+ "note": "매거진 표지 글에서 장소를 찾는 이름표 — 앱 도시 목록(city-roster.json)에서 흔한 낱말과 겹치는 이름을 뺀 것 + 우리 글에 자주 나오는 곳 + 나라",
+ "places": [
+  {
+   "name": "속초",
+   "lat": 38.2,
+   "lng": 128.6,
+   "country": "KR",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "춘천",
+   "lat": 37.9,
+   "lng": 127.7,
+   "country": "KR",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "강릉",
+   "lat": 37.8,
+   "lng": 128.9,
+   "country": "KR",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "서울",
+   "lat": 37.6,
+   "lng": 127.0,
+   "country": "KR",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "인천",
+   "lat": 37.5,
+   "lng": 126.7,
+   "country": "KR",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "태안",
+   "lat": 36.7,
+   "lng": 126.3,
+   "country": "KR",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "안동",
+   "lat": 36.6,
+   "lng": 128.7,
+   "country": "KR",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "대전",
+   "lat": 36.4,
+   "lng": 127.4,
+   "country": "KR",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "대구",
+   "lat": 35.9,
+   "lng": 128.6,
+   "country": "KR",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "경주",
+   "lat": 35.8,
+   "lng": 129.2,
+   "country": "KR",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "전주",
+   "lat": 35.8,
+   "lng": 127.1,
+   "country": "KR",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "부산",
+   "lat": 35.2,
+   "lng": 129.1,
+   "country": "KR",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "광주",
+   "lat": 35.2,
+   "lng": 126.9,
+   "country": "KR",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "통영",
+   "lat": 34.9,
+   "lng": 128.4,
+   "country": "KR",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "여수",
+   "lat": 34.8,
+   "lng": 127.7,
+   "country": "KR",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "목포",
+   "lat": 34.8,
+   "lng": 126.4,
+   "country": "KR",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "제주",
+   "lat": 33.5,
+   "lng": 126.5,
+   "country": "KR",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "도쿄",
+   "lat": 35.7,
+   "lng": 139.7,
+   "country": "JP",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "오사카",
+   "lat": 34.7,
+   "lng": 135.5,
+   "country": "JP",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "교토",
+   "lat": 35.0,
+   "lng": 135.8,
+   "country": "JP",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "삿포로",
+   "lat": 43.1,
+   "lng": 141.4,
+   "country": "JP",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "후쿠오카",
+   "lat": 33.6,
+   "lng": 130.4,
+   "country": "JP",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "나고야",
+   "lat": 35.2,
+   "lng": 136.9,
+   "country": "JP",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "히로시마",
+   "lat": 34.4,
+   "lng": 132.5,
+   "country": "JP",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "오키나와",
+   "lat": 26.2,
+   "lng": 127.7,
+   "country": "JP",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "가나자와",
+   "lat": 36.6,
+   "lng": 136.6,
+   "country": "JP",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "센다이",
+   "lat": 38.3,
+   "lng": 141.0,
+   "country": "JP",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "타이베이",
+   "lat": 25.0,
+   "lng": 121.6,
+   "country": "TW",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "가오슝",
+   "lat": 22.6,
+   "lng": 120.3,
+   "country": "TW",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "홍콩",
+   "lat": 22.3,
+   "lng": 114.2,
+   "country": "HK",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "마카오",
+   "lat": 22.2,
+   "lng": 113.5,
+   "country": "MO",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "상하이",
+   "lat": 31.2,
+   "lng": 121.5,
+   "country": "CN",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "베이징",
+   "lat": 39.9,
+   "lng": 116.4,
+   "country": "CN",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "광저우",
+   "lat": 23.1,
+   "lng": 113.3,
+   "country": "CN",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "청두",
+   "lat": 30.6,
+   "lng": 104.1,
+   "country": "CN",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "칭다오",
+   "lat": 36.1,
+   "lng": 120.4,
+   "country": "CN",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "방콕",
+   "lat": 13.8,
+   "lng": 100.5,
+   "country": "TH",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "치앙마이",
+   "lat": 18.8,
+   "lng": 99.0,
+   "country": "TH",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "푸껫",
+   "lat": 7.9,
+   "lng": 98.4,
+   "country": "TH",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "하노이",
+   "lat": 21.0,
+   "lng": 105.8,
+   "country": "VN",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "호치민",
+   "lat": 10.8,
+   "lng": 106.7,
+   "country": "VN",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "다낭",
+   "lat": 16.1,
+   "lng": 108.2,
+   "country": "VN",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "싱가포르",
+   "lat": 1.4,
+   "lng": 103.8,
+   "country": "SG",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "쿠알라룸푸르",
+   "lat": 3.1,
+   "lng": 101.7,
+   "country": "MY",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "페낭",
+   "lat": 5.4,
+   "lng": 100.3,
+   "country": "MY",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "자카르타",
+   "lat": -6.2,
+   "lng": 106.8,
+   "country": "ID",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "발리",
+   "lat": -8.7,
+   "lng": 115.2,
+   "country": "ID",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "마닐라",
+   "lat": 14.6,
+   "lng": 121.0,
+   "country": "PH",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "프놈펜",
+   "lat": 11.6,
+   "lng": 104.9,
+   "country": "KH",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "씨엠립",
+   "lat": 13.4,
+   "lng": 103.9,
+   "country": "KH",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "비엔티안",
+   "lat": 18.0,
+   "lng": 102.6,
+   "country": "LA",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "양곤",
+   "lat": 16.9,
+   "lng": 96.2,
+   "country": "MM",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "델리",
+   "lat": 28.6,
+   "lng": 77.2,
+   "country": "IN",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "뭄바이",
+   "lat": 19.1,
+   "lng": 72.9,
+   "country": "IN",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "벵갈루루",
+   "lat": 13.0,
+   "lng": 77.6,
+   "country": "IN",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "콜카타",
+   "lat": 22.6,
+   "lng": 88.4,
+   "country": "IN",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "카트만두",
+   "lat": 27.7,
+   "lng": 85.3,
+   "country": "NP",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "콜롬보",
+   "lat": 6.9,
+   "lng": 79.9,
+   "country": "LK",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "카라치",
+   "lat": 24.9,
+   "lng": 67.0,
+   "country": "PK",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "타슈켄트",
+   "lat": 41.3,
+   "lng": 69.2,
+   "country": "UZ",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "알마티",
+   "lat": 43.2,
+   "lng": 76.9,
+   "country": "KZ",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "울란바토르",
+   "lat": 47.9,
+   "lng": 106.9,
+   "country": "MN",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "두바이",
+   "lat": 25.2,
+   "lng": 55.3,
+   "country": "AE",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "아부다비",
+   "lat": 24.5,
+   "lng": 54.4,
+   "country": "AE",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "도하",
+   "lat": 25.3,
+   "lng": 51.5,
+   "country": "QA",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "이스탄불",
+   "lat": 41.0,
+   "lng": 29.0,
+   "country": "TR",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "카파도키아",
+   "lat": 38.6,
+   "lng": 34.8,
+   "country": "TR",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "텔아비브",
+   "lat": 32.1,
+   "lng": 34.8,
+   "country": "IL",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "예루살렘",
+   "lat": 31.8,
+   "lng": 35.2,
+   "country": "IL",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "암만",
+   "lat": 32.0,
+   "lng": 35.9,
+   "country": "JO",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "테헤란",
+   "lat": 35.7,
+   "lng": 51.4,
+   "country": "IR",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "리야드",
+   "lat": 24.7,
+   "lng": 46.7,
+   "country": "SA",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "런던",
+   "lat": 51.5,
+   "lng": -0.1,
+   "country": "GB",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "에든버러",
+   "lat": 55.9,
+   "lng": -3.2,
+   "country": "GB",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "더블린",
+   "lat": 53.3,
+   "lng": -6.3,
+   "country": "IE",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "파리",
+   "lat": 48.9,
+   "lng": 2.4,
+   "country": "FR",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "암스테르담",
+   "lat": 52.4,
+   "lng": 4.9,
+   "country": "NL",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "브뤼셀",
+   "lat": 50.8,
+   "lng": 4.4,
+   "country": "BE",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "룩셈부르크",
+   "lat": 49.6,
+   "lng": 6.1,
+   "country": "LU",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "로마",
+   "lat": 41.9,
+   "lng": 12.5,
+   "country": "IT",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "밀라노",
+   "lat": 45.5,
+   "lng": 9.2,
+   "country": "IT",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "베네치아",
+   "lat": 45.4,
+   "lng": 12.3,
+   "country": "IT",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "피렌체",
+   "lat": 43.8,
+   "lng": 11.3,
+   "country": "IT",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "나폴리",
+   "lat": 40.9,
+   "lng": 14.3,
+   "country": "IT",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "바르셀로나",
+   "lat": 41.4,
+   "lng": 2.2,
+   "country": "ES",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "마드리드",
+   "lat": 40.4,
+   "lng": -3.7,
+   "country": "ES",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "세비야",
+   "lat": 37.4,
+   "lng": -6.0,
+   "country": "ES",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "리스본",
+   "lat": 38.7,
+   "lng": -9.1,
+   "country": "PT",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "포르투",
+   "lat": 41.2,
+   "lng": -8.6,
+   "country": "PT",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "아테네",
+   "lat": 38.0,
+   "lng": 23.7,
+   "country": "GR",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "산토리니",
+   "lat": 36.4,
+   "lng": 25.4,
+   "country": "GR",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "두브로브니크",
+   "lat": 42.6,
+   "lng": 18.1,
+   "country": "HR",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "자그레브",
+   "lat": 45.8,
+   "lng": 16.0,
+   "country": "HR",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "류블랴나",
+   "lat": 46.1,
+   "lng": 14.5,
+   "country": "SI",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "베를린",
+   "lat": 52.5,
+   "lng": 13.4,
+   "country": "DE",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "뮌헨",
+   "lat": 48.1,
+   "lng": 11.6,
+   "country": "DE",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "프랑크푸르트",
+   "lat": 50.1,
+   "lng": 8.7,
+   "country": "DE",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "함부르크",
+   "lat": 53.6,
+   "lng": 10.0,
+   "country": "DE",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "잘츠부르크",
+   "lat": 47.8,
+   "lng": 13.0,
+   "country": "AT",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "프라하",
+   "lat": 50.1,
+   "lng": 14.4,
+   "country": "CZ",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "부다페스트",
+   "lat": 47.5,
+   "lng": 19.0,
+   "country": "HU",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "바르샤바",
+   "lat": 52.2,
+   "lng": 21.0,
+   "country": "PL",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "크라쿠프",
+   "lat": 50.1,
+   "lng": 19.9,
+   "country": "PL",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "취리히",
+   "lat": 47.4,
+   "lng": 8.5,
+   "country": "CH",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "인터라켄",
+   "lat": 46.7,
+   "lng": 7.9,
+   "country": "CH",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "코펜하겐",
+   "lat": 55.7,
+   "lng": 12.6,
+   "country": "DK",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "스톡홀름",
+   "lat": 59.3,
+   "lng": 18.1,
+   "country": "SE",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "오슬로",
+   "lat": 59.9,
+   "lng": 10.8,
+   "country": "NO",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "헬싱키",
+   "lat": 60.2,
+   "lng": 24.9,
+   "country": "FI",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "레이캬비크",
+   "lat": 64.1,
+   "lng": -21.9,
+   "country": "IS",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "트롬쇠",
+   "lat": 69.7,
+   "lng": 19.0,
+   "country": "NO",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "모스크바",
+   "lat": 55.8,
+   "lng": 37.6,
+   "country": "RU",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "상트페테르부르크",
+   "lat": 59.9,
+   "lng": 30.3,
+   "country": "RU",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "키이우",
+   "lat": 50.5,
+   "lng": 30.5,
+   "country": "UA",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "부쿠레슈티",
+   "lat": 44.4,
+   "lng": 26.1,
+   "country": "RO",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "소피아",
+   "lat": 42.7,
+   "lng": 23.3,
+   "country": "BG",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "카이로",
+   "lat": 30.0,
+   "lng": 31.2,
+   "country": "EG",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "마라케시",
+   "lat": 31.6,
+   "lng": -8.0,
+   "country": "MA",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "카사블랑카",
+   "lat": 33.6,
+   "lng": -7.6,
+   "country": "MA",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "튀니스",
+   "lat": 36.8,
+   "lng": 10.2,
+   "country": "TN",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "케이프타운",
+   "lat": -33.9,
+   "lng": 18.4,
+   "country": "ZA",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "요하네스버그",
+   "lat": -26.2,
+   "lng": 28.0,
+   "country": "ZA",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "나이로비",
+   "lat": -1.3,
+   "lng": 36.8,
+   "country": "KE",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "잔지바르",
+   "lat": -6.2,
+   "lng": 39.2,
+   "country": "TZ",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "아디스아바바",
+   "lat": 9.0,
+   "lng": 38.8,
+   "country": "ET",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "라고스",
+   "lat": 6.5,
+   "lng": 3.4,
+   "country": "NG",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "아크라",
+   "lat": 5.6,
+   "lng": -0.2,
+   "country": "GH",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "다카르",
+   "lat": 14.7,
+   "lng": -17.4,
+   "country": "SN",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "뉴욕",
+   "lat": 40.7,
+   "lng": -74.0,
+   "country": "US",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "보스턴",
+   "lat": 42.4,
+   "lng": -71.1,
+   "country": "US",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "워싱턴",
+   "lat": 38.9,
+   "lng": -77.0,
+   "country": "US",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "시카고",
+   "lat": 41.9,
+   "lng": -87.6,
+   "country": "US",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "토론토",
+   "lat": 43.7,
+   "lng": -79.4,
+   "country": "CA",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "몬트리올",
+   "lat": 45.5,
+   "lng": -73.6,
+   "country": "CA",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "밴쿠버",
+   "lat": 49.3,
+   "lng": -123.1,
+   "country": "CA",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "샌프란시스코",
+   "lat": 37.8,
+   "lng": -122.4,
+   "country": "US",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "로스앤젤레스",
+   "lat": 34.1,
+   "lng": -118.2,
+   "country": "US",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "시애틀",
+   "lat": 47.6,
+   "lng": -122.3,
+   "country": "US",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "포틀랜드",
+   "lat": 45.5,
+   "lng": -122.7,
+   "country": "US",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "라스베이거스",
+   "lat": 36.2,
+   "lng": -115.1,
+   "country": "US",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "샌디에이고",
+   "lat": 32.7,
+   "lng": -117.2,
+   "country": "US",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "덴버",
+   "lat": 39.7,
+   "lng": -105.0,
+   "country": "US",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "오스틴",
+   "lat": 30.3,
+   "lng": -97.7,
+   "country": "US",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "마이애미",
+   "lat": 25.8,
+   "lng": -80.2,
+   "country": "US",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "뉴올리언스",
+   "lat": 30.0,
+   "lng": -90.1,
+   "country": "US",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "호놀룰루",
+   "lat": 21.3,
+   "lng": -157.9,
+   "country": "US",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "앵커리지",
+   "lat": 61.2,
+   "lng": -149.9,
+   "country": "US",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "멕시코시티",
+   "lat": 19.4,
+   "lng": -99.1,
+   "country": "MX",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "칸쿤",
+   "lat": 21.2,
+   "lng": -86.8,
+   "country": "MX",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "아바나",
+   "lat": 23.1,
+   "lng": -82.4,
+   "country": "CU",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "과테말라시티",
+   "lat": 14.6,
+   "lng": -90.5,
+   "country": "GT",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "파나마시티",
+   "lat": 9.0,
+   "lng": -79.5,
+   "country": "PA",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "쿠스코",
+   "lat": -13.5,
+   "lng": -72.0,
+   "country": "PE",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "라파스",
+   "lat": -16.5,
+   "lng": -68.1,
+   "country": "BO",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "키토",
+   "lat": -0.2,
+   "lng": -78.5,
+   "country": "EC",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "보고타",
+   "lat": 4.7,
+   "lng": -74.1,
+   "country": "CO",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "카르타헤나",
+   "lat": 10.4,
+   "lng": -75.5,
+   "country": "CO",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "산티아고",
+   "lat": -33.4,
+   "lng": -70.7,
+   "country": "CL",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "부에노스아이레스",
+   "lat": -34.6,
+   "lng": -58.4,
+   "country": "AR",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "몬테비데오",
+   "lat": -34.9,
+   "lng": -56.2,
+   "country": "UY",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "우수아이아",
+   "lat": -54.8,
+   "lng": -68.3,
+   "country": "AR",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "상파울루",
+   "lat": -23.5,
+   "lng": -46.6,
+   "country": "BR",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "리우데자네이루",
+   "lat": -22.9,
+   "lng": -43.2,
+   "country": "BR",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "시드니",
+   "lat": -33.9,
+   "lng": 151.2,
+   "country": "AU",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "멜버른",
+   "lat": -37.8,
+   "lng": 145.0,
+   "country": "AU",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "브리즈번",
+   "lat": -27.5,
+   "lng": 153.0,
+   "country": "AU",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "케언스",
+   "lat": -16.9,
+   "lng": 145.8,
+   "country": "AU",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "오클랜드",
+   "lat": -36.9,
+   "lng": 174.8,
+   "country": "NZ",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "웰링턴",
+   "lat": -41.3,
+   "lng": 174.8,
+   "country": "NZ",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "퀸스타운",
+   "lat": -45.0,
+   "lng": 168.7,
+   "country": "NZ",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "누메아",
+   "lat": -22.3,
+   "lng": 166.5,
+   "country": "NC",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "가마쿠라",
+   "lat": 35.3192,
+   "lng": 139.5467,
+   "country": "JP",
+   "zoom": 4.5,
+   "kind": "city"
+  },
+  {
+   "name": "하코네",
+   "lat": 35.2324,
+   "lng": 139.1069,
+   "country": "JP",
+   "zoom": 4.5,
+   "kind": "city"
+  },
+  {
+   "name": "가와구치코",
+   "lat": 35.5,
+   "lng": 138.76,
+   "country": "JP",
+   "zoom": 4.5,
+   "kind": "city"
+  },
+  {
+   "name": "후지산",
+   "lat": 35.3606,
+   "lng": 138.7274,
+   "country": "JP",
+   "zoom": 4.5,
+   "kind": "city"
+  },
+  {
+   "name": "시부야",
+   "lat": 35.6595,
+   "lng": 139.7005,
+   "country": "JP",
+   "zoom": 4.5,
+   "kind": "city"
+  },
+  {
+   "name": "신주쿠",
+   "lat": 35.6938,
+   "lng": 139.7034,
+   "country": "JP",
+   "zoom": 4.5,
+   "kind": "city"
+  },
+  {
+   "name": "아키하바라",
+   "lat": 35.6984,
+   "lng": 139.7731,
+   "country": "JP",
+   "zoom": 4.5,
+   "kind": "city"
+  },
+  {
+   "name": "요코하마",
+   "lat": 35.4437,
+   "lng": 139.638,
+   "country": "JP",
+   "zoom": 4.5,
+   "kind": "city"
+  },
+  {
+   "name": "고베",
+   "lat": 34.6901,
+   "lng": 135.1955,
+   "country": "JP",
+   "zoom": 4.5,
+   "kind": "city"
+  },
+  {
+   "name": "유후인",
+   "lat": 33.265,
+   "lng": 131.356,
+   "country": "JP",
+   "zoom": 4.5,
+   "kind": "city"
+  },
+  {
+   "name": "벳푸",
+   "lat": 33.2846,
+   "lng": 131.4914,
+   "country": "JP",
+   "zoom": 4.5,
+   "kind": "city"
+  },
+  {
+   "name": "나가사키",
+   "lat": 32.7503,
+   "lng": 129.8777,
+   "country": "JP",
+   "zoom": 4.5,
+   "kind": "city"
+  },
+  {
+   "name": "가고시마",
+   "lat": 31.5966,
+   "lng": 130.5571,
+   "country": "JP",
+   "zoom": 4.5,
+   "kind": "city"
+  },
+  {
+   "name": "다카마쓰",
+   "lat": 34.3428,
+   "lng": 134.0466,
+   "country": "JP",
+   "zoom": 4.5,
+   "kind": "city"
+  },
+  {
+   "name": "마쓰야마",
+   "lat": 33.8392,
+   "lng": 132.7657,
+   "country": "JP",
+   "zoom": 4.5,
+   "kind": "city"
+  },
+  {
+   "name": "하코다테",
+   "lat": 41.7687,
+   "lng": 140.729,
+   "country": "JP",
+   "zoom": 4.5,
+   "kind": "city"
+  },
+  {
+   "name": "오타루",
+   "lat": 43.1907,
+   "lng": 140.9947,
+   "country": "JP",
+   "zoom": 4.5,
+   "kind": "city"
+  },
+  {
+   "name": "닛코",
+   "lat": 36.7199,
+   "lng": 139.6982,
+   "country": "JP",
+   "zoom": 4.5,
+   "kind": "city"
+  },
+  {
+   "name": "나트랑",
+   "lat": 12.2388,
+   "lng": 109.1967,
+   "country": "VN",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "푸꾸옥",
+   "lat": 10.2899,
+   "lng": 103.984,
+   "country": "VN",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "호이안",
+   "lat": 15.8801,
+   "lng": 108.338,
+   "country": "VN",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "보라카이",
+   "lat": 11.9674,
+   "lng": 121.9248,
+   "country": "PH",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "코타키나발루",
+   "lat": 5.9804,
+   "lng": 116.0735,
+   "country": "MY",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "파타야",
+   "lat": 12.9236,
+   "lng": 100.8825,
+   "country": "TH",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "타이난",
+   "lat": 22.9999,
+   "lng": 120.227,
+   "country": "TW",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "타이중",
+   "lat": 24.1477,
+   "lng": 120.6736,
+   "country": "TW",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "지우펀",
+   "lat": 25.1092,
+   "lng": 121.8448,
+   "country": "TW",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "간절곶",
+   "lat": 35.3591,
+   "lng": 129.3606,
+   "country": "KR",
+   "zoom": 4.5,
+   "kind": "city"
+  },
+  {
+   "name": "울산",
+   "lat": 35.5384,
+   "lng": 129.3114,
+   "country": "KR",
+   "zoom": 4.5,
+   "kind": "city"
+  },
+  {
+   "name": "포항",
+   "lat": 36.019,
+   "lng": 129.3435,
+   "country": "KR",
+   "zoom": 4.5,
+   "kind": "city"
+  },
+  {
+   "name": "거제",
+   "lat": 34.8806,
+   "lng": 128.6211,
+   "country": "KR",
+   "zoom": 4.5,
+   "kind": "city"
+  },
+  {
+   "name": "남해",
+   "lat": 34.8377,
+   "lng": 127.8925,
+   "country": "KR",
+   "zoom": 4.5,
+   "kind": "city"
+  },
+  {
+   "name": "양양",
+   "lat": 38.0754,
+   "lng": 128.619,
+   "country": "KR",
+   "zoom": 4.5,
+   "kind": "city"
+  },
+  {
+   "name": "가평",
+   "lat": 37.8315,
+   "lng": 127.5105,
+   "country": "KR",
+   "zoom": 4.5,
+   "kind": "city"
+  },
+  {
+   "name": "서귀포",
+   "lat": 33.2541,
+   "lng": 126.56,
+   "country": "KR",
+   "zoom": 4.5,
+   "kind": "city"
+  },
+  {
+   "name": "성수",
+   "lat": 37.5446,
+   "lng": 127.0557,
+   "country": "KR",
+   "zoom": 4.5,
+   "kind": "city"
+  },
+  {
+   "name": "홍대",
+   "lat": 37.5563,
+   "lng": 126.9236,
+   "country": "KR",
+   "zoom": 4.5,
+   "kind": "city"
+  },
+  {
+   "name": "명동",
+   "lat": 37.5636,
+   "lng": 126.9826,
+   "country": "KR",
+   "zoom": 4.5,
+   "kind": "city"
+  },
+  {
+   "name": "강남",
+   "lat": 37.4979,
+   "lng": 127.0276,
+   "country": "KR",
+   "zoom": 4.5,
+   "kind": "city"
+  },
+  {
+   "name": "해운대",
+   "lat": 35.1587,
+   "lng": 129.1604,
+   "country": "KR",
+   "zoom": 4.5,
+   "kind": "city"
+  },
+  {
+   "name": "광안리",
+   "lat": 35.1532,
+   "lng": 129.1186,
+   "country": "KR",
+   "zoom": 4.5,
+   "kind": "city"
+  },
+  {
+   "name": "경복궁",
+   "lat": 37.5796,
+   "lng": 126.977,
+   "country": "KR",
+   "zoom": 4.5,
+   "kind": "city"
+  },
+  {
+   "name": "디즈니랜드",
+   "lat": 35.6329,
+   "lng": 139.8804,
+   "country": "JP",
+   "zoom": 4.5,
+   "kind": "city"
+  },
+  {
+   "name": "유니버설",
+   "lat": 34.6654,
+   "lng": 135.4323,
+   "country": "JP",
+   "zoom": 4.5,
+   "kind": "city"
+  },
+  {
+   "name": "하와이",
+   "lat": 20.8,
+   "lng": -156.3,
+   "country": "US",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "괌",
+   "lat": 13.4443,
+   "lng": 144.7937,
+   "country": "GU",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "사이판",
+   "lat": 15.185,
+   "lng": 145.7467,
+   "country": "MP",
+   "zoom": 4,
+   "kind": "city"
+  },
+  {
+   "name": "한국",
+   "lat": 36.3,
+   "lng": 127.8,
+   "country": "KR",
+   "zoom": 3.0,
+   "kind": "country"
+  },
+  {
+   "name": "대한민국",
+   "lat": 36.3,
+   "lng": 127.8,
+   "country": "KR",
+   "zoom": 3.0,
+   "kind": "country"
+  },
+  {
+   "name": "일본",
+   "lat": 36.2,
+   "lng": 138.3,
+   "country": "JP",
+   "zoom": 2.2,
+   "kind": "country"
+  },
+  {
+   "name": "대만",
+   "lat": 23.7,
+   "lng": 121.0,
+   "country": "TW",
+   "zoom": 3.5,
+   "kind": "country"
+  },
+  {
+   "name": "중국",
+   "lat": 35.0,
+   "lng": 104.0,
+   "country": "CN",
+   "zoom": 1.6,
+   "kind": "country"
+  },
+  {
+   "name": "태국",
+   "lat": 15.5,
+   "lng": 101.0,
+   "country": "TH",
+   "zoom": 2.5,
+   "kind": "country"
+  },
+  {
+   "name": "베트남",
+   "lat": 15.9,
+   "lng": 105.8,
+   "country": "VN",
+   "zoom": 2.3,
+   "kind": "country"
+  },
+  {
+   "name": "필리핀",
+   "lat": 12.9,
+   "lng": 121.8,
+   "country": "PH",
+   "zoom": 2.4,
+   "kind": "country"
+  },
+  {
+   "name": "말레이시아",
+   "lat": 4.2,
+   "lng": 108.0,
+   "country": "MY",
+   "zoom": 2.2,
+   "kind": "country"
+  },
+  {
+   "name": "인도네시아",
+   "lat": -2.5,
+   "lng": 118.0,
+   "country": "ID",
+   "zoom": 1.8,
+   "kind": "country"
+  },
+  {
+   "name": "라오스",
+   "lat": 18.2,
+   "lng": 103.9,
+   "country": "LA",
+   "zoom": 3.0,
+   "kind": "country"
+  },
+  {
+   "name": "캄보디아",
+   "lat": 12.6,
+   "lng": 104.9,
+   "country": "KH",
+   "zoom": 3.2,
+   "kind": "country"
+  },
+  {
+   "name": "몽골",
+   "lat": 46.9,
+   "lng": 103.8,
+   "country": "MN",
+   "zoom": 2.2,
+   "kind": "country"
+  },
+  {
+   "name": "미국",
+   "lat": 39.5,
+   "lng": -98.4,
+   "country": "US",
+   "zoom": 1.6,
+   "kind": "country"
+  },
+  {
+   "name": "캐나다",
+   "lat": 56.0,
+   "lng": -106.0,
+   "country": "CA",
+   "zoom": 1.5,
+   "kind": "country"
+  },
+  {
+   "name": "멕시코",
+   "lat": 23.6,
+   "lng": -102.5,
+   "country": "MX",
+   "zoom": 2.0,
+   "kind": "country"
+  },
+  {
+   "name": "호주",
+   "lat": -25.3,
+   "lng": 133.8,
+   "country": "AU",
+   "zoom": 1.7,
+   "kind": "country"
+  },
+  {
+   "name": "뉴질랜드",
+   "lat": -41.0,
+   "lng": 174.0,
+   "country": "NZ",
+   "zoom": 2.5,
+   "kind": "country"
+  },
+  {
+   "name": "프랑스",
+   "lat": 46.6,
+   "lng": 2.4,
+   "country": "FR",
+   "zoom": 2.8,
+   "kind": "country"
+  },
+  {
+   "name": "영국",
+   "lat": 54.0,
+   "lng": -2.5,
+   "country": "GB",
+   "zoom": 2.8,
+   "kind": "country"
+  },
+  {
+   "name": "이탈리아",
+   "lat": 42.8,
+   "lng": 12.5,
+   "country": "IT",
+   "zoom": 2.8,
+   "kind": "country"
+  },
+  {
+   "name": "스페인",
+   "lat": 40.2,
+   "lng": -3.7,
+   "country": "ES",
+   "zoom": 2.8,
+   "kind": "country"
+  },
+  {
+   "name": "독일",
+   "lat": 51.2,
+   "lng": 10.4,
+   "country": "DE",
+   "zoom": 3.0,
+   "kind": "country"
+  },
+  {
+   "name": "스위스",
+   "lat": 46.8,
+   "lng": 8.2,
+   "country": "CH",
+   "zoom": 3.8,
+   "kind": "country"
+  },
+  {
+   "name": "오스트리아",
+   "lat": 47.6,
+   "lng": 14.1,
+   "country": "AT",
+   "zoom": 3.6,
+   "kind": "country"
+  },
+  {
+   "name": "체코",
+   "lat": 49.8,
+   "lng": 15.5,
+   "country": "CZ",
+   "zoom": 3.6,
+   "kind": "country"
+  },
+  {
+   "name": "포르투갈",
+   "lat": 39.6,
+   "lng": -8.0,
+   "country": "PT",
+   "zoom": 3.2,
+   "kind": "country"
+  },
+  {
+   "name": "그리스",
+   "lat": 39.1,
+   "lng": 22.9,
+   "country": "GR",
+   "zoom": 3.0,
+   "kind": "country"
+  },
+  {
+   "name": "튀르키예",
+   "lat": 39.0,
+   "lng": 35.2,
+   "country": "TR",
+   "zoom": 2.6,
+   "kind": "country"
+  },
+  {
+   "name": "터키",
+   "lat": 39.0,
+   "lng": 35.2,
+   "country": "TR",
+   "zoom": 2.6,
+   "kind": "country"
+  },
+  {
+   "name": "네덜란드",
+   "lat": 52.2,
+   "lng": 5.3,
+   "country": "NL",
+   "zoom": 3.8,
+   "kind": "country"
+  },
+  {
+   "name": "아이슬란드",
+   "lat": 64.9,
+   "lng": -18.6,
+   "country": "IS",
+   "zoom": 3.2,
+   "kind": "country"
+  },
+  {
+   "name": "노르웨이",
+   "lat": 64.5,
+   "lng": 12.0,
+   "country": "NO",
+   "zoom": 2.4,
+   "kind": "country"
+  },
+  {
+   "name": "핀란드",
+   "lat": 64.0,
+   "lng": 26.0,
+   "country": "FI",
+   "zoom": 2.4,
+   "kind": "country"
+  },
+  {
+   "name": "이집트",
+   "lat": 26.8,
+   "lng": 30.8,
+   "country": "EG",
+   "zoom": 2.6,
+   "kind": "country"
+  },
+  {
+   "name": "아랍에미리트",
+   "lat": 24.0,
+   "lng": 54.0,
+   "country": "AE",
+   "zoom": 3.4,
+   "kind": "country"
+  },
+  {
+   "name": "크로아티아",
+   "lat": 45.1,
+   "lng": 15.2,
+   "country": "HR",
+   "zoom": 3.4,
+   "kind": "country"
+  },
+  {
+   "name": "헝가리",
+   "lat": 47.2,
+   "lng": 19.5,
+   "country": "HU",
+   "zoom": 3.6,
+   "kind": "country"
+  },
+  {
+   "name": "폴란드",
+   "lat": 52.0,
+   "lng": 19.1,
+   "country": "PL",
+   "zoom": 3.0,
+   "kind": "country"
+  },
+  {
+   "name": "싱가포르",
+   "lat": 1.35,
+   "lng": 103.82,
+   "country": "SG",
+   "zoom": 4.5,
+   "kind": "country"
+  },
+  {
+   "name": "유럽",
+   "lat": 50.0,
+   "lng": 10.0,
+   "zoom": 1.8,
+   "kind": "region"
+  },
+  {
+   "name": "동남아",
+   "lat": 10.0,
+   "lng": 110.0,
+   "zoom": 1.8,
+   "kind": "region"
+  }
+ ]
+}
