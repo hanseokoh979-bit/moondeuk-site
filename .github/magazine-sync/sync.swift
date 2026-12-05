@@ -182,6 +182,7 @@ func readCover(_ image: CGImage) -> Cover? {
         while lo > 0, row[lo].rect.minX - row[lo - 1].rect.maxX < h * 2 { lo -= 1 }
         while hi < row.count - 1, row[hi + 1].rect.minX - row[hi].rect.maxX < h * 2 { hi += 1 }
         kicker = cleanEdge(row[lo...hi].map(\.text).joined(separator: " "))
+            .replacingOccurrences(of: "[•∙⋅‧]", with: "·", options: .regularExpression)   // 가운뎃점을 글머리표로 읽기도 한다
     }
 
     // 강조 구절 — 흰 글자 대신 노랑 · 주황 글자인 글자들(낱말 가운데서 갈리기도 한다 — 「할인 중|이에요」)
@@ -280,11 +281,12 @@ struct APIError: Error, CustomStringConvertible {
     var description: String
 }
 
-struct Child: Decodable { var id: String; var media_type: String?; var media_url: String? }
+struct Child: Decodable { var id: String; var media_type: String?; var media_url: String?; var thumbnail_url: String? }
 struct Children: Decodable { var data: [Child] }
 struct Media: Decodable {
     var id: String
     var media_type: String?
+    var media_url: String?
     var permalink: String?
     var timestamp: String?
     var caption: String?
@@ -330,7 +332,7 @@ let userPath: String = {
 
 /// 내 게시물 전부(페이지를 끝까지) — 캡션을 못 받는 토큰이면 캡션 없이 다시
 func allMedia(token: String) async throws -> [Media] {
-    var fields = "id,media_type,permalink,timestamp,caption,username,children{media_type,media_url}"
+    var fields = "id,media_type,media_url,permalink,timestamp,caption,username,children{media_type,media_url,thumbnail_url}"
     var next: URL? = api(userPath + "/media", ["fields": fields, "limit": "50"], token: token)
     var all: [Media] = []
     var retried = false
@@ -342,7 +344,7 @@ func allMedia(token: String) async throws -> [Media] {
         } catch let error as APIError where !retried && all.isEmpty {
             print("캡션 없이 다시 받는다: \(error)")
             retried = true
-            fields = "id,media_type,permalink,timestamp,username,children{media_type,media_url}"
+            fields = "id,media_type,media_url,permalink,timestamp,username,children{media_type,media_url,thumbnail_url}"
             next = api(userPath + "/media", ["fields": fields, "limit": "50"], token: token)
         }
     }
@@ -489,7 +491,10 @@ do {
 
         // 표지(첫 장)를 잠깐 받아 글자를 읽는다
         var cover: Cover?
-        let coverURL = m.media_type == "IMAGE" ? nil : m.children?.data.first(where: { $0.media_type != "VIDEO" })?.media_url
+        // 첫 장이 동영상(여행지 소개 꼴의 브이로그)이면 그 표지 그림 — 뒤 장을 읽으면 다른 글이 제목이 된다(2026-12-05 후쿠오카 편)
+        let first = m.children?.data.first
+        let coverURL = m.media_type == "IMAGE" ? m.media_url
+            : first?.media_type == "VIDEO" ? first?.thumbnail_url : first?.media_url
         if let s = coverURL, let url = URL(string: s), let data = try? await get(url), let cg = image(from: data) {
             cover = readCover(cg)
         }
