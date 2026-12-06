@@ -1,6 +1,8 @@
 {
   "version": 1,
   "issues": [
+    { "id": "DgnNhLYmAUy", "title": "있는 거 알았어요?", "kicker": "도쿄에도 요아정",
+      "lat": 35.7, "lng": 139.7, "zoom": 4, "country": "JP", "slides": 7, "posted": "2026-12-07", "lang": "ko", "auto": true },
     { "id": "Dgm2phFGNIU", "title": "겨울에만 먹으러 가는\n국내 바다 4곳", "kicker": "12월 1일, 대게 금어기가 끝났어요",
       "lat": 36.019, "lng": 129.3435, "zoom": 4.5, "country": "KR", "slides": 6, "posted": "2026-12-06", "lang": "ko", "auto": true },
     { "id": "DgmdRbQGIeh", "title": "올겨울 놓치면 1년 기다리는\n겨울 축제 달력\n의 서울, 빛", "kicker": "12월부터 1월까지, 날짜순",
