@@ -1,6 +1,10 @@
 {
   "version": 1,
   "issues": [
+    { "id": "Dgm2phFGNIU", "title": "겨울에만 먹으러 가는\n국내 바다 4곳", "kicker": "12월 1일, 대게 금어기가 끝났어요",
+      "lat": 36.019, "lng": 129.3435, "zoom": 4.5, "country": "KR", "slides": 6, "posted": "2026-12-06", "lang": "ko", "auto": true },
+    { "id": "DgmdRbQGIeh", "title": "올겨울 놓치면 1년 기다리는\n겨울 축제 달력\n의 서울, 빛", "kicker": "12월부터 1월까지, 날짜순",
+      "lat": 37.6, "lng": 127, "zoom": 4, "country": "KR", "slides": 5, "posted": "2026-12-06", "lang": "ko", "auto": true },
     { "id": "Dgh4jPtmPhT", "title": "후쿠오카에서 딱 하루,\n어디부터 가지?", "highlight": "어디부터 가지?", "accent": "#ff8a3d", "kicker": "후쿠오카 하루 코스",
       "lat": 33.6, "lng": 130.4, "zoom": 4, "country": "JP", "slides": 9, "posted": "2026-12-04", "lang": "ko" },
     { "id": "Dgh02LRmHlk", "title": "12월 핀란드에선\n얼음 없는 하키\n세계선수권이 열려요", "highlight": "얼음 없는 하키", "accent": "#ff8a3d", "kicker": "남자 플로어볼 세계선수권 · 12.5 - 12.13",
