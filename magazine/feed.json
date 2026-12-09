@@ -1,6 +1,10 @@
 {
   "version": 1,
   "issues": [
+    { "id": "DgtyMU2mOai", "title": "NFtD-1F", "kicker": "",
+      "lat": 33.6, "lng": 130.4, "zoom": 4, "country": "JP", "slides": 4, "posted": "2026-12-09", "lang": "en", "auto": true },
+    { "id": "DgthcfqGE8t", "title": "러닝 좋아하는 사람\n모여라~", "kicker": "해외 런트립 코스 4",
+      "lat": 35.7, "lng": 139.7, "zoom": 4, "country": "JP", "slides": 6, "posted": "2026-12-09", "lang": "ko", "auto": true },
     { "id": "DgoWbPOmJ8D", "title": "POPUP", "kicker": "",
       "lat": 35.2, "lng": 129.1, "zoom": 4, "country": "KR", "slides": 9, "posted": "2026-12-07", "lang": "en", "auto": true },
     { "id": "DgnNhLYmAUy", "title": "있는 거 알았어요?", "kicker": "도쿄에도 요아정",
