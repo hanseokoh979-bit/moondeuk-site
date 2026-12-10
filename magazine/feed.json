@@ -1,6 +1,8 @@
 {
   "version": 1,
   "issues": [
+    { "id": "DgwiZvumNeK", "title": "2027 연휴별로\n딱 맞는 여행지", "kicker": "연차 정했으면 이제 어디 갈지",
+      "lat": 26.2, "lng": 127.7, "zoom": 4, "country": "JP", "slides": 7, "posted": "2026-12-10", "lang": "ko", "auto": true },
     { "id": "DgtyMU2mOai", "title": "NFtD-1F", "kicker": "",
       "lat": 33.6, "lng": 130.4, "zoom": 4, "country": "JP", "slides": 4, "posted": "2026-12-09", "lang": "en", "auto": true },
     { "id": "DgthcfqGE8t", "title": "러닝 좋아하는 사람\n모여라~", "kicker": "해외 런트립 코스 4",
