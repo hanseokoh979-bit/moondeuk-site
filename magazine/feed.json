@@ -1,6 +1,10 @@
 {
   "version": 1,
   "issues": [
+    { "id": "Dg2Tb6DmAFX", "title": "차 없이 가는\n겨울 제천 하루", "kicker": "청량리에서 KTX로 1시간",
+      "slides": 10, "posted": "2026-12-12", "lang": "ko", "auto": true },
+    { "id": "Dg1uudHGHvM", "title": "이 예쁜 오로라\n좀 보세요오", "kicker": "",
+      "lat": 64.9, "lng": -18.6, "zoom": 3.2, "country": "IS", "slides": 7, "posted": "2026-12-12", "lang": "ko", "auto": true },
     { "id": "DgzxOBsGEBA", "title": "먹을 수 있다고??", "kicker": "도쿄바나나를",
       "lat": 35.7, "lng": 139.7, "zoom": 4, "country": "JP", "slides": 5, "posted": "2026-12-11", "lang": "ko", "auto": true },
     { "id": "DgwiZvumNeK", "title": "2027 연휴별로\n딱 맞는 여행지", "kicker": "연차 정했으면 이제 어디 갈지",
