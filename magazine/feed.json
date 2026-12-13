@@ -1,6 +1,8 @@
 {
   "version": 1,
   "issues": [
+    { "id": "Dg3sFR2mPui", "title": "겨울 프라하\n하루 코스", "kicker": "크리스마스 지나도 1월 6일까지",
+      "lat": 50.1, "lng": 14.4, "zoom": 4, "country": "CZ", "slides": 7, "posted": "2026-12-13", "lang": "ko", "auto": true },
     { "id": "Dg2Tb6DmAFX", "title": "차 없이 가는\n겨울 제천 하루", "kicker": "청량리에서 KTX로 1시간",
       "slides": 10, "posted": "2026-12-12", "lang": "ko", "auto": true },
     { "id": "Dg1uudHGHvM", "title": "이 예쁜 오로라\n좀 보세요오", "kicker": "",
