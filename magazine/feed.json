@@ -1,6 +1,8 @@
 {
   "version": 1,
   "issues": [
+    { "id": "Dg87UsFmBZX", "title": "물의 마을 가볼래요?", "kicker": "상하이에서 지하철 타고",
+      "lat": 31.2, "lng": 121.5, "zoom": 4, "country": "CN", "slides": 7, "posted": "2026-12-15", "lang": "ko", "auto": true },
     { "id": "Dg7VCm4mIHe", "title": "부산 크리스마스\n카페 5", "kicker": "부산에서 눈 내리는 카페 본 적 있어요?",
       "lat": 35.2, "lng": 129.1, "zoom": 4, "country": "KR", "slides": 7, "posted": "2026-12-14", "lang": "ko", "auto": true },
     { "id": "Dg3sFR2mPui", "title": "겨울 프라하\n하루 코스", "kicker": "크리스마스 지나도 1월 6일까지",
