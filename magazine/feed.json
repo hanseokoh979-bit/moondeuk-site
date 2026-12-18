@@ -1,6 +1,8 @@
 {
   "version": 1,
   "issues": [
+    { "id": "DhEvE-nmOh0", "title": "영화 속 홍콩\n하루 코스", "kicker": "구룡성채 세트장이 입장료 0원",
+      "lat": 22.3, "lng": 114.2, "zoom": 4, "country": "HK", "slides": 7, "posted": "2026-12-18", "lang": "ko", "auto": true },
     { "id": "Dg87UsFmBZX", "title": "물의 마을 가볼래요?", "kicker": "상하이에서 지하철 타고",
       "lat": 31.2, "lng": 121.5, "zoom": 4, "country": "CN", "slides": 7, "posted": "2026-12-15", "lang": "ko", "auto": true },
     { "id": "Dg7VCm4mIHe", "title": "부산 크리스마스\n카페 5", "kicker": "부산에서 눈 내리는 카페 본 적 있어요?",
