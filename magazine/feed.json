@@ -1,6 +1,8 @@
 {
   "version": 1,
   "issues": [
+    { "id": "DhRtQH7GDZl", "title": "겨울 런던에서만\n볼 수 있는 2곳", "kicker": "가본 사람은 평생 못 잊는대요",
+      "lat": 51.5, "lng": -0.1, "zoom": 4, "country": "GB", "slides": 4, "posted": "2026-12-23", "lang": "ko", "auto": true },
     { "id": "DhEvE-nmOh0", "title": "영화 속 홍콩\n하루 코스", "kicker": "구룡성채 세트장이 입장료 0원",
       "lat": 22.3, "lng": 114.2, "zoom": 4, "country": "HK", "slides": 7, "posted": "2026-12-18", "lang": "ko", "auto": true },
     { "id": "Dg87UsFmBZX", "title": "물의 마을 가볼래요?", "kicker": "상하이에서 지하철 타고",
