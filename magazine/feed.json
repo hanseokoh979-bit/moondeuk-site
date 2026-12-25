@@ -1,6 +1,8 @@
 {
   "version": 1,
   "issues": [
+    { "id": "DhX6j3VGNdu", "title": "런던 근교, 하루만 빼도\n인생샷 남는 코스", "kicker": "광고 · 겨울 런던 근교 당일치기 BEST 3",
+      "lat": 51.5, "lng": -0.1, "zoom": 4, "country": "GB", "slides": 5, "posted": "2026-12-25", "lang": "ko", "auto": true },
     { "id": "DhRtQH7GDZl", "title": "겨울 런던에서만\n볼 수 있는 2곳", "kicker": "가본 사람은 평생 못 잊는대요",
       "lat": 51.5, "lng": -0.1, "zoom": 4, "country": "GB", "slides": 4, "posted": "2026-12-23", "lang": "ko", "auto": true },
     { "id": "DhEvE-nmOh0", "title": "영화 속 홍콩\n하루 코스", "kicker": "구룡성채 세트장이 입장료 0원",
