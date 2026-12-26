@@ -1,6 +1,8 @@
 {
   "version": 1,
   "issues": [
+    { "id": "DhahToyGFhr", "title": "대전 빵 여행,\n여기도 들러보세요", "kicker": "성심당 줄 서는 김에",
+      "lat": 36.4, "lng": 127.4, "zoom": 4, "country": "KR", "slides": 5, "posted": "2026-12-26", "lang": "ko", "auto": true },
     { "id": "DhX6j3VGNdu", "title": "런던 근교, 하루만 빼도\n인생샷 남는 코스", "kicker": "광고 · 겨울 런던 근교 당일치기 BEST 3",
       "lat": 51.5, "lng": -0.1, "zoom": 4, "country": "GB", "slides": 5, "posted": "2026-12-25", "lang": "ko", "auto": true },
     { "id": "DhRtQH7GDZl", "title": "겨울 런던에서만\n볼 수 있는 2곳", "kicker": "가본 사람은 평생 못 잊는대요",
